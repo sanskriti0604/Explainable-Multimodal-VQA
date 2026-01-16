@@ -1,0 +1,31 @@
+# IDE configuration
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# DATA (VERY LARGE)
+images/
+annotations/
+vqa_processed/
+assets/
+
+# TRAINING OUTPUTS / MODELS
+train_checkpoint/
+train_local/
+neon_intelligence_model/
+my-vqa-model/
+
+# ENV
+.env
+venv/
+env/
+
+#Processed outputs
+vqa_processed/
+*.json
